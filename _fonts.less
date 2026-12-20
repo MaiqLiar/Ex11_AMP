@@ -1,0 +1,36 @@
+.font-face(@family; @file; @format: 'truetype') {
+  @font-face {
+    font-family: @family;
+    src: url("fonts/@{file}") format(@format);
+  }
+}
+
+// класс-идентификатор, который включает шрифт
+.font-id(@id; @family) {
+  #@{id} {
+    font-family: @family;
+  }
+}
+
+.font-face('GothamRounded-Medium'; 'GothamRnd-Medium.otf'; 'opentype');
+.font-face('Arial-ItalicMT';       'ariali.ttf');
+.font-face('Arial-BoldItalicMT';   'arialbi.ttf');
+.font-face('ArialMT';              'arial.ttf');
+.font-face('DINMittelschriftStd';  'DINMittelschriftStd.otf'; 'opentype');
+.font-face('AauxProMediumItalic';  'AauxPro-MediumItalic.ttf');
+.font-face('AauxProBoldItalic';    'AauxPro-BoldItalic.ttf');
+.font-face('Kievit-Black';         'Kievit Black.ttf');
+.font-face('Kievit-Bold';          'Kievit Bold.ttf');
+.font-face('Kievit-Book';          'Kievit Book.ttf');
+
+.font-id(Kievit-Black; 'Kievit-Black');
+.font-id(Kievit-Book; 'Kievit-Book');
+.font-id(Kievit-Bold; 'Kievit-Bold');
+.font-id(DINMittelschriftStd; 'DINMittelschriftStd');
+.font-id(Arial-ItalicMT; 'Arial-ItalicMT');
+.font-id(ArialMT; 'ArialMT');
+.font-id(AauxProMediumItalic; 'AauxProMediumItalic');
+.font-id(AauxProBoldItalic; 'AauxProBoldItalic');
+.font-id(GothamRounded-Medium; 'GothamRounded-Medium');
+.font-id(Arial-BoldItalicMT; 'Arial-BoldItalicMT');
+.font-id(Light_Brigade_Condensed_Condensed; 'Arial Narrow');

@@ -1,0 +1,41 @@
+// Экран 481–900px
+@body-overflow-x:       hidden;
+@header-direction:      row;
+@header-height:         80px;
+@right-hd-align:        auto;
+@nav-direction:         column;
+@shadow-width:          100%;
+@image-position:        left top;
+@builders-direction:    column;
+@two-photos-align:      center;
+@t-text-justify:        flex-start;
+@text-icons-direction:  column;
+@alert-width:           auto;
+@alert-padding-right:   20px;
+@alert-margin-bottom:   25px;
+@corner-right:          -30px;
+@set3-direction:        column;
+@col-width:             auto;
+@title-margin-top:      25px;
+@item-padding-right:    0;
+
+@import "_common";
+
+ul {
+  .nav-gradient();
+  border-bottom: 2px solid @nav-border;
+}
+
+.logo_sub_t,
+.magic_m {
+  display: none;
+}
+
+.pikchi {
+  .flex(column);
+  height: 1500px;
+}
+.pikcha {
+  height: calc(100% / 4 - 10px);
+  margin-bottom: 10px;
+}

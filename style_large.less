@@ -1,0 +1,41 @@
+// Экран шире 900px
+// Значения, которые отличаются от других размеров:
+@body-overflow-x:       visible;
+@header-direction:      row;
+@header-height:         80px;
+@right-hd-align:        auto;
+@nav-direction:         row;
+@shadow-width:          auto;
+@image-position:        center;
+@builders-direction:    row;
+@two-photos-align:      auto;
+@t-text-justify:        flex-start;
+@text-icons-direction:  row;
+@alert-width:           calc(50% - 7.5px);
+@alert-padding-right:   10px;
+@alert-margin-bottom:   0;
+@corner-right:          -20px;
+@set3-direction:        row;
+@col-width:             33%;
+@title-margin-top:      25px;
+@item-padding-right:    10px;
+
+@import "_common";
+
+nav {
+  .nav-gradient();
+}
+ul {
+  border-right: 2px solid @nav-border;
+}
+
+.pikchi {
+  display: flex;
+  flex-wrap: wrap;
+  height: 450px;
+  gap: 10px;
+}
+.pikcha {
+  flex: 0 0 calc(50% - 5px);
+  flex-direction: column;
+}

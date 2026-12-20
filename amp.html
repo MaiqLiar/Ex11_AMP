@@ -1,0 +1,423 @@
+<!doctype html>
+<html amp lang="ru">
+<head>
+<meta charset="utf-8">
+<script async src="https://cdn.ampproject.org/v0.js"></script>
+<title>Civil Development</title>
+<link rel="canonical" href="index.html">
+<meta name="viewport" content="width=device-width,minimum-scale=1,initial-scale=1">
+<style amp-boilerplate>body{-webkit-animation:-amp-start 8s steps(1,end) 0s 1 normal both;-moz-animation:-amp-start 8s steps(1,end) 0s 1 normal both;-ms-animation:-amp-start 8s steps(1,end) 0s 1 normal both;animation:-amp-start 8s steps(1,end) 0s 1 normal both}@-webkit-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-moz-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-ms-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-o-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}</style><noscript><style amp-boilerplate>body{-webkit-animation:none;-moz-animation:none;-ms-animation:none;animation:none}</style></noscript>
+<style amp-custom>
+@font-face{font-family:'GothamRounded-Medium';src:url("fonts/GothamRnd-Medium.otf") format('opentype')}
+@font-face{font-family:'Arial-ItalicMT';src:url("fonts/ariali.ttf") format('truetype')}
+@font-face{font-family:'Arial-BoldItalicMT';src:url("fonts/arialbi.ttf") format('truetype')}
+@font-face{font-family:'ArialMT';src:url("fonts/arial.ttf") format('truetype')}
+@font-face{font-family:'DINMittelschriftStd';src:url("fonts/DINMittelschriftStd.otf") format('opentype')}
+@font-face{font-family:'AauxProMediumItalic';src:url("fonts/AauxPro-MediumItalic.ttf") format('truetype')}
+@font-face{font-family:'AauxProBoldItalic';src:url("fonts/AauxPro-BoldItalic.ttf") format('truetype')}
+@font-face{font-family:'Kievit-Black';src:url("fonts/Kievit Black.ttf") format('truetype')}
+@font-face{font-family:'Kievit-Bold';src:url("fonts/Kievit Bold.ttf") format('truetype')}
+@font-face{font-family:'Kievit-Book';src:url("fonts/Kievit Book.ttf") format('truetype')}
+.Kievit-Black{font-family:'Kievit-Black'}
+.Kievit-Book{font-family:'Kievit-Book'}
+.Kievit-Bold{font-family:'Kievit-Bold'}
+.DINMittelschriftStd{font-family:'DINMittelschriftStd'}
+.Arial-ItalicMT{font-family:'Arial-ItalicMT'}
+.ArialMT{font-family:'ArialMT'}
+.AauxProMediumItalic{font-family:'AauxProMediumItalic'}
+.AauxProBoldItalic{font-family:'AauxProBoldItalic'}
+.GothamRounded-Medium{font-family:'GothamRounded-Medium'}
+.Arial-BoldItalicMT{font-family:'Arial-BoldItalicMT'}
+.Light_Brigade_Condensed_Condensed{font-family:'Arial Narrow'}
+.sqrs{position:absolute;width:99%;object-fit:contain;z-index:-10}
+header .head_light{position:absolute;z-index:-9;height:300%;width:100%}
+.left_hd{display:flex;flex-direction:row;margin-top:15px}
+.left_hd .gears{object-fit:contain}
+.left_hd .logo_sub_t{font-size:12px;text-align:end;margin-top:0;margin-right:4px;color:#b3b3b3}
+.left_hd .cidev{display:flex;flex-direction:row;font-size:20px}
+.left_hd .cidev .city, .left_hd .cidev .dev{margin-top:5px;margin-bottom:0}
+.left_hd .cidev .city{color:#168b95;font-weight:bold}
+.left_hd .cidev .dev{color:#8e8f8a;font-weight:normal}
+.right_hd .search{font-size:14px;text-align:left}
+.right_hd .search_bar{display:flex;flex-direction:row;justify-content:end;width:200px;margin-right:30px;background:linear-gradient(to right, #d5d5d5, #e3e3e3);box-shadow:1px 2px 1px rgba(0, 0, 0, 0.1)}
+.right_hd .search_bar .go{width:100%;font-size:16px;margin:3px 3px 3px 0;text-align:right;color:#545353}
+.right_hd .search_bar .loopa{position:absolute;width:45px;margin-right:-15px;margin-top:-4px}
+ul{margin:0;position:relative;display:flex;flex-direction:column;align-items:center;padding:0;width:100%}
+.arrow{position:absolute;top:2px}
+h4{font-weight:normal;text-align:center}
+#ul7{display:none}
+.main{position:relative;margin-left:5%;margin-right:5%;margin-top:25px}
+.pikchi{width:100%;margin:0 auto}
+.pikcha{position:relative;overflow:hidden}
+.pikcha .blu{position:absolute;right:0;bottom:0;width:80%;background:rgba(103, 177, 183, 0.8)}
+.pikcha .blu .blu_t{font-size:30px;color:#fff;text-align:left;font-weight:bold;margin-bottom:0;margin-left:5px}
+.pikcha .blu .blu_subt{font-size:10px;margin-bottom:20px;margin-left:5px}
+.b_top_shadow{margin-top:10px;margin-left:15%;width:70%;height:20px;transform:rotate(180deg);z-index:-9}
+.b_bottom_shadow{position:absolute;bottom:0;margin-left:15%;width:70%;transform:rotate(180deg)}
+.b_bottom_shine{position:absolute;left:0;bottom:-100px;width:100%;height:100px;z-index:-7}
+.builders .b_shine{position:absolute;width:100%}
+.builders .two_photos .blurry_p{object-fit:contain;height:100%}
+.builders .two_photos .people{position:absolute;left:64px;top:12px;height:95%;object-fit:contain}
+.builders .more_text{display:flex;flex-direction:column;justify-content:center;margin-left:0;width:100%;padding-bottom:25px}
+.builders .more_text .t_text .building_t{font-size:22px;margin-bottom:5px;color:#67b1b7;text-shadow:2px 2px 1px rgba(0, 0, 0, 0.1)}
+.builders .more_text .t_text .building_t .build{color:#168b95}
+.builders .more_text .t_text .slesh{font-size:60px;color:#fff;margin-left:5px;text-shadow:2px 2px 1px rgba(0, 0, 0, 0.1)}
+.builders .more_text .t_text .small_bt{font-size:12px;margin-left:5px;color:#625159}
+.builders .more_text .text_icons .alert_tools .at{height:40px;margin-right:15px}
+.builders .more_text .text_icons .alert_tools .at_txt{position:relative}
+.builders .more_text .text_icons .alert_tools .at_txt .at_tit{color:#1f1f1f;margin-top:10px;margin-bottom:10px;font-size:13px}
+#alert_tools_tools{margin-left:15px}
+.underline{text-decoration:underline;color:#858585;font-size:12px}
+.black{position:relative;width:100%;margin-top:25px;padding-bottom:25px;background:linear-gradient(to bottom, #363636, #292929);z-index:1}
+.set3 .title_fsth .title123{color:#fff;font-size:22px;font-weight:bold;margin-left:15px;margin-top:10px}
+.set3 .title_fsth .title123 .next_txt{color:#b3b3b3}
+.set3 .title_fsth .sub_title123{color:rgba(255, 255, 255, 0.5);font-size:9px;margin-left:15px;margin-bottom:10px}
+.set3 .title_fsth .arrow_down{position:absolute;height:32px;align-self:flex-end;bottom:-8px}
+.set3 .pik_n_txt .small_pik{margin-left:15px;margin-right:15px;object-fit:contain}
+.set3 .pik_n_txt .right_title{color:#fff;font-size:13px}
+.set3 .pik_n_txt .v_p{font-size:12px;color:#5cd6e4;margin-top:10px}
+.set3 .plus_img{margin-left:15px;margin-right:15px;position:relative;height:15px}
+.set3 .plus_txt{color:#fff}
+.set3 .punkt{align-self:flex-start;margin-left:15px;margin-right:15px;font-size:17px;color:#5cd6e4}
+.set3 .second_p_t{color:#858585}
+.set3 .more{color:#fff}
+#del_border{border:none}
+hr{margin:0 0 21px;height:2px;border:none;background-color:#333333}
+footer{padding-top:2px;background:#1f1f1f;color:#858585}
+footer .f_txt{display:flex;flex-direction:column;justify-content:center;align-items:center}
+footer .f_txt .nav_type{font-size:13px}
+footer .f_txt .copyright{margin-bottom:30px;font-size:10px}
+@media (min-width:481px){
+header{display:flex;flex-direction:row;justify-content:space-between;height:80px;margin-left:5%;margin-right:5%;position:relative}
+.right_hd{display:flex;flex-direction:column;align-self:auto;margin-top:15px}
+.builders .more_text .t_text{display:flex;flex-direction:row;position:relative;align-items:center;justify-content:flex-start}
+.set3 .title_fsth{display:flex;flex-direction:column;position:relative;margin-top:25px;background-color:#2a2a2a;border-bottom:2px solid rgba(157, 157, 157, 0.5)}
+}
+@media (max-width:900px){
+body{background:#e6e6e6;overflow-x:hidden}
+nav{position:relative;margin-top:25px;margin-left:5%;margin-right:5%;display:flex;flex-direction:column;justify-content:space-around;align-items:center}
+.main_top_shadow{position:absolute;left:50%;top:-25px;width:100%;transform:translate(-50%, 0);align-self:center;z-index:-9}
+.builders{display:flex;flex-direction:column;position:relative;margin-top:-5px;margin-bottom:0;z-index:1;background:#e6e6e6}
+.builders .two_photos{position:relative;align-self:center}
+.set3{position:relative;margin-left:5%;margin-right:5%;display:flex;flex-direction:column;gap:20px}
+.set3 .first, .set3 .second, .set3 .third{width:auto}
+.set3 .pik_n_txt{display:flex;flex-direction:row;align-items:flex-start;margin-top:25px;padding-bottom:10px;padding-right:0;border-bottom:2px solid rgba(157, 157, 157, 0.5)}
+.set3 .plus1{display:flex;flex-direction:row;position:relative;align-items:center;font-size:12px;padding:10px 0 10px 0}
+.set3 .plus2{display:flex;flex-direction:row;position:relative;align-items:center;font-size:12px;padding:10px 0 10px 0;background:rgba(0, 0, 0, 0.05)}
+ul{background:linear-gradient(to bottom, #fff, #ebebeb);border-bottom:2px solid #e3e3e3}
+.logo_sub_t, .magic_m{display:none}
+.pikchi{display:flex;flex-direction:column;height:1500px}
+.pikcha{height:calc(100% / 4 - 10px);margin-bottom:10px}
+}
+@media (min-width:901px),(max-width:480px){
+.builders .more_text .text_icons{display:flex;flex-direction:row;position:relative;font-size:12px;margin-top:10px}
+.builders .more_text .text_icons .alert_tools{display:flex;flex-direction:row;position:relative;width:calc(50% - 7.5px);padding-right:10px;margin-bottom:0;border-radius:10px;color:#858585}
+.builders .more_text .text_icons .alert_tools .corner{position:absolute;top:-20px;right:-20px;width:100%;height:100%;z-index:-8}
+}
+@media (min-width:901px){
+body{background:#e6e6e6;overflow-x:visible}
+nav{position:relative;margin-top:25px;margin-left:5%;margin-right:5%;display:flex;flex-direction:row;justify-content:space-around;align-items:center}
+.main_top_shadow{position:absolute;left:50%;top:-25px;width:536px;transform:translate(-50%, 0);align-self:center;z-index:-9}
+.pikcha .image{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;object-position:center;z-index:-1}
+.builders{display:flex;flex-direction:row;position:relative;margin-top:-5px;margin-bottom:0;z-index:1;background:#e6e6e6}
+.builders .two_photos{position:relative;align-self:auto}
+.set3{position:relative;margin-left:5%;margin-right:5%;display:flex;flex-direction:row;gap:20px}
+.set3 .first, .set3 .second, .set3 .third{width:33%}
+.set3 .pik_n_txt{display:flex;flex-direction:row;align-items:flex-start;margin-top:25px;padding-bottom:10px;padding-right:10px;border-bottom:2px solid rgba(157, 157, 157, 0.5)}
+.set3 .plus1{display:flex;flex-direction:row;position:relative;align-items:center;font-size:12px;padding:10px 10px 10px 0}
+.set3 .plus2{display:flex;flex-direction:row;position:relative;align-items:center;font-size:12px;padding:10px 10px 10px 0;background:rgba(0, 0, 0, 0.05)}
+nav{background:linear-gradient(to bottom, #fff, #ebebeb)}
+ul{border-right:2px solid #e3e3e3}
+.pikchi{display:flex;flex-wrap:wrap;height:450px;gap:10px}
+.pikcha{flex:0 0 calc(50% - 5px);flex-direction:column}
+.pikcha .image img{object-fit:cover;object-position:center}
+}
+@media (min-width:481px) and (max-width:900px){
+.pikcha .image{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;object-position:left top;z-index:-1}
+.builders .more_text .text_icons{display:flex;flex-direction:column;position:relative;font-size:12px;margin-top:10px}
+.builders .more_text .text_icons .alert_tools{display:flex;flex-direction:row;position:relative;width:auto;padding-right:20px;margin-bottom:25px;border-radius:10px;color:#858585}
+.builders .more_text .text_icons .alert_tools .corner{position:absolute;top:-20px;right:-30px;width:100%;height:100%;z-index:-8}
+.pikcha .image img{object-fit:cover;object-position:left top}
+}
+@media (max-width:480px){
+header{display:flex;flex-direction:column;justify-content:space-between;height:auto;margin-left:5%;margin-right:5%;position:relative}
+.right_hd{display:flex;flex-direction:column;align-self:center;margin-top:15px}
+.pikcha .image{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;object-position:top right;z-index:-1}
+.builders .more_text .t_text{display:flex;flex-direction:row;position:relative;align-items:center;justify-content:center}
+.set3 .title_fsth{display:flex;flex-direction:column;position:relative;margin-top:0;background-color:#2a2a2a;border-bottom:2px solid rgba(157, 157, 157, 0.5)}
+footer{word-wrap:break-word;text-align:center}
+footer .f_txt{margin-left:10px;margin-right:10px}
+.pikcha .image img{object-fit:cover;object-position:top right}
+}
+/* --- правки, нужные именно для AMP --- */
+body{padding:8px}
+amp-img{flex-shrink:0}
+.alert_tools .corner{left:auto;bottom:auto}
+.core-title{margin-left:10px}
+</style>
+</head>
+<body>
+
+ <amp-img src="imgs/background_squares.png" class="sqrs" alt="" layout="responsive" width="1200" height="317"></amp-img>
+ <header>
+  <amp-img src="imgs/halfsphere_shine_top.png" class="head_light" alt="" layout="fill"></amp-img>
+  <div class="left_hd">
+    <amp-img src="imgs/gears.png" class="gears" alt="Gears" layout="fixed" width="88" height="87"></amp-img>
+    <div>
+      <div class="cidev"><h2 class="city Kievit-Black">C<span class="magic_m">ITY</span></h2><h2 class="dev Kievit-Book">DEV<span class="magic_m">ELOPMENT</span></h2></div>
+      <p class="logo_sub_t DINMittelschriftStd">AWARDED CIVIL ENGINEERING COMPANY</p>
+    </div>
+  </div>
+  <div class="right_hd">
+    <div class="search DINMittelschriftStd">SEARCH THE SITE</div>
+    <div class="search_bar">
+      <div class="go DINMittelschriftStd">GO</div>
+      <amp-img src="imgs/search.png" class="loopa" alt="" layout="fixed" width="45" height="45"></amp-img>
+    </div>
+  </div>
+ </header>
+
+
+
+ <nav>
+      
+  <ul id="ul1">
+     <amp-img src="imgs/ARROW.png" class="arrow" alt="" layout="fixed" width="9" height="5"></amp-img>
+     <h4 class="DINMittelschriftStd">HOME PAGE</h4>
+  </ul>
+  <ul id="ul2">
+    <amp-img src="imgs/ARROW.png" class="arrow" alt="" layout="fixed" width="9" height="5"></amp-img>
+    <h4 class="DINMittelschriftStd">ABOUT US</h4>
+  </ul>
+  <ul id="ul3">
+    <amp-img src="imgs/ARROW.png" class="arrow" alt="" layout="fixed" width="9" height="5"></amp-img>
+    <h4 class="DINMittelschriftStd">SERVICES</h4>
+  </ul>
+  <ul id="ul4">
+    <amp-img src="imgs/ARROW.png" class="arrow" alt="" layout="fixed" width="9" height="5"></amp-img>
+    <h4 class="DINMittelschriftStd">CONSULTING</h4>
+  </ul>
+  <ul id="ul5">
+    <amp-img src="imgs/ARROW.png" class="arrow" alt="" layout="fixed" width="9" height="5"></amp-img>
+    <h4 class="DINMittelschriftStd">PARTNERS</h4>
+  </ul>
+  <ul id="ul6">
+    <amp-img src="imgs/ARROW.png" class="arrow" alt="" layout="fixed" width="9" height="5"></amp-img>
+    <h4 class="DINMittelschriftStd">CONTACT US</h4>
+  </ul>
+  <ul id="ul7">
+    <h4 class="DINMittelschriftStd">.<br>.<br>.</h4>
+  </ul>
+
+
+</nav>
+ <div class="main">
+  <amp-img src="imgs/Horizontal%20Dividor.png" class="main_top_shadow" alt="" layout="responsive" width="536" height="18"></amp-img>
+    <div class="pikchi">
+      <div class="pikcha" id="id0">
+        <amp-img src="imgs/bridge.png" class="image" alt="Engineering" layout="fill" object-fit="cover"></amp-img>
+        <div class="blu">
+          <div class="blu_t Kievit-Black">ENGINEERING</div>
+          <div class="blu_subt DINMittelschriftStd">SUSPENDISSE NEC LIBERO A TORTOR TEMPUS ELEIFEND.</div>
+
+        </div>
+      </div>
+      <div class="pikcha" id="id1">
+        <amp-img src="imgs/fancy_house.png" class="image" alt="Architecture" layout="fill" object-fit="cover"></amp-img>
+        <div class="blu">
+          <div class="blu_t Kievit-Black">ARCHITECTURE</div>
+          <div class="blu_subt DINMittelschriftStd">NUNC BLANDIT NISI QUIS ARCU VULPUTATE CONDIMENTUM</div>
+
+        </div>
+      </div>
+      <div class="pikcha" id="id2">
+        <amp-img src="imgs/building.png" class="image" alt="Construction" layout="fill" object-fit="cover"></amp-img>
+        <div class="blu">
+          <div class="blu_t Kievit-Black">CONSTUCTION</div>
+          <div class="blu_subt DINMittelschriftStd">CRAS SEMPER VOLUTPAT PURUS QUIS SEMPER.</div>
+
+        </div>
+      </div>
+      <div class="pikcha" id="id3">
+        <amp-img src="imgs/veter.png" class="image" alt="Environment" layout="fill" object-fit="cover"></amp-img>
+        <div class="blu">
+          <div class="blu_t Kievit-Black">ENVIROMENT</div>
+          <div class="blu_subt DINMittelschriftStd">VESTIBULUM SCELERISQUE VARIUS SEM VITAE</div>
+
+        </div>
+      </div>
+    </div>
+
+
+
+
+
+    <amp-img src="imgs/Horizontal%20Dividor.png" class="b_top_shadow" alt="" layout="fixed-height" height="20"></amp-img>
+    <div class="builders">
+      
+      <amp-img src="imgs/halfsphere_shine_top.png" class="b_shine" alt="" layout="responsive" width="1200" height="222"></amp-img>
+      <div class="two_photos">
+        <amp-img src="imgs/people_with_blur.png" class="blurry_p" alt="" layout="fixed" width="367" height="244"></amp-img>
+        <amp-img src="imgs/people.png" class="people" alt="Builders" layout="fixed" width="248" height="231"></amp-img>
+        
+      </div>
+      <div class="more_text">
+        <div class="t_text">
+          <div class="building_t AauxProMediumItalic"><span class="build AauxProBoldItalic">Building</span> a better future together!</div>
+          <div class="slesh Light_Brigade_Condensed_Condensed">/</div>
+          <div class="small_bt Arial-ItalicMT">Lorem ipsum dolor sit amet, consectetu adipiscing  elit. Nunc posuere accumsan</div>
+        </div>
+        <div class="text_icons">
+          <div class="alert_tools">
+            <amp-img src="imgs/shiny_corner.png" class="corner" alt="" layout="fill"></amp-img>
+            <amp-img src="imgs/icon_alert.png" class="at" alt="" layout="fixed" width="40" height="40"></amp-img>
+            <div class="at_txt">
+              <div class="at_tit GothamRounded-Medium">QUALITY AND SECURITY</div>
+              <div class="at_underline">
+                <span class="underline ArialMT">Cras porta suscipit tellus eu commodo. Aliquam sociosqu ad litora torquent per conubia nostra, </span>Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos
+              </div>
+              
+            </div>
+        </div>
+        <div class="alert_tools" id="alert_tools_tools">
+          <amp-img src="imgs/shiny_corner.png" class="corner" alt="" layout="fill"></amp-img>
+          <amp-img src="imgs/icon_tools.png" class="at" alt="" layout="fixed" width="40" height="40"></amp-img>
+          <div class="at_txt">
+            <div class="at_tit GothamRounded-Medium">RESEARCH AND DEVELOPMENT</div>
+            <div class="at_underline">
+              <span class="underline ArialMT">Cras porta suscipit tellus eu commodo. Aliquam sociosqu ad litora torquent per conubia nostra, </span>Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos
+            </div>            
+          </div>
+      </div>
+      </div>
+      
+    </div>
+    <amp-img src="imgs/Horizontal%20Dividor.png" class="b_bottom_shadow" alt="" layout="responsive" width="536" height="18"></amp-img>
+    <amp-img src="imgs/halfsphere_shine_top.png" class="b_bottom_shine" alt="" layout="fixed-height" height="100"></amp-img>
+ </div>
+ </div>
+ <div class="black">
+  <div class="set3">
+
+    <div class="first">
+      <div class="title_fsth">
+        <amp-img src="imgs/arrow_down.png" class="arrow_down" alt="" layout="fixed" width="33" height="32"></amp-img>
+        <div class="title123 Kievit-Bold">FEATURED <span class="next_txt">SERVICES</span></div>
+        <div class="sub_title123 DINMittelschriftStd">VESTIBULUM SCELERISQUE VARIOS SEM VITAE</div>
+      </div>
+      <div class="pik_n_txt">
+          <amp-img src="imgs/two_builders.png" class="small_pik" alt="Two builders" layout="fixed" width="76" height="76"></amp-img>
+          <div class="right_txt">
+            <div class="right_title Arial-BoldItalicMT">Proin mollis fermentum luctus.</div>
+            <div class="underline ArialMT">Cras porta suscipit tellus eu commodo. Aliqua eu mi vel magna sollicitudin congue eu</div>
+          </div>
+      </div>
+      <div class="plus1 Arial-ItalicMT">
+        <amp-img src="imgs/plus.png" class="plus_img" alt="" layout="fixed" width="15" height="15"></amp-img>
+        <div class="plus_txt">Lorem ipsum dolor sit amet, consectetu adipiscing</div>
+      </div>
+      <div class="plus2 Arial-ItalicMT">
+        <amp-img src="imgs/plus.png" class="plus_img" alt="" layout="fixed" width="15" height="15"></amp-img>
+        <div class="plus_txt">elit. Nunc posuere accumsan pellentesque.</div>
+      </div>
+      <div class="plus1 Arial-ItalicMT">
+        <amp-img src="imgs/plus.png" class="plus_img" alt="" layout="fixed" width="15" height="15"></amp-img>
+        <div class="plus_txt">Pellentesque vulputate  Lorem ipsum dolor sit amet,</div>
+      </div>
+      <div class="plus2 Arial-ItalicMT">
+        <amp-img src="imgs/plus.png" class="plus_img" alt="" layout="fixed" width="15" height="15"></amp-img>
+        <div class="plus_txt">consectetur adipiscing elit. Nunc posuere</div>
+      </div>
+      <div class="plus1 Arial-ItalicMT">
+        <amp-img src="imgs/plus.png" class="plus_img" alt="" layout="fixed" width="15" height="15"></amp-img>
+        <div class="plus_txt">accumsan Lorem ipsum dolor sit amet, consectetu</div>
+      </div>
+      <div class="plus2 Arial-ItalicMT">
+        <amp-img src="imgs/plus.png" class="plus_img" alt="" layout="fixed" width="15" height="15"></amp-img>
+        <div class="plus_txt">adipiscing elit. Nunc posuere accumsan</div>
+      </div>
+    </div>
+
+
+
+
+
+
+    <div class="second">
+      <div class="title_fsth">
+        <amp-img src="imgs/arrow_down.png" class="arrow_down" alt="" layout="fixed" width="33" height="32"></amp-img>
+        <div class="title123 Kievit-Bold">OUR <span class="next_txt">CORE VALUES</span></div>
+        <div class="sub_title123 DINMittelschriftStd">CLASS APTENT TACITI SOCIOSQU AD LITORA</div>
+      </div>
+      <div class="pik_n_txt">
+          <div class="right_txt">
+            <div class="right_title Arial-BoldItalicMT core-title">Litora torquent per conubia nostra, per inceptos himenaeos. Vestibulum posuere lacinia consequat.</div>
+          </div>
+      </div>
+      <div class="plus1">
+        <div class="punkt GothamRounded-Medium">01.</div>
+        <div class="second_p_t ArialMT">
+          Cras porta suscipit tellus eu commodo. Aliqua eu mi vel magna sollicitudin eu <span class="more">// more</span>
+        </div>
+      </div>
+      <div class="plus2">
+        <div class="punkt GothamRounded-Medium">02.</div>
+        <div class="second_p_t ArialMT">
+          Aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos <span class="more">// more</span>
+        </div>
+      </div>
+      <div class="plus1">
+        <div class="punkt GothamRounded-Medium">03.</div>
+        <div class="second_p_t ArialMT">
+          Cras porta suscipit tellus eu commodo. Aliqua eu mi vel magna sollicitudin eu <span class="more">// more</span>
+        </div>
+      </div>
+    </div>
+
+    
+
+
+
+
+    <div class="third">
+      <div class="title_fsth">
+        <amp-img src="imgs/arrow_down.png" class="arrow_down" alt="" layout="fixed" width="33" height="32"></amp-img>
+        <div class="title123 Kievit-Bold">OUR <span class="next_txt">CORE VALUES</span></div>
+        <div class="sub_title123 DINMittelschriftStd">CLASS APTENT TACITI SOCIOSQU AD LITORA</div>
+      </div>
+      <div class="pik_n_txt">
+        <amp-img src="imgs/houses.png" class="small_pik" alt="Houses" layout="fixed" width="76" height="76"></amp-img>
+        <div class="right_txt">
+          <div class="right_title Arial-BoldItalicMT">Proin mollis fermentum luctus.</div>
+          <div class="underline ArialMT">Cras porta suscipit tellus eu commodo. Aliqua eu mi vel magna sollicitudin congue eu</div>
+          <div class="v_p GothamRounded-Medium">VIEW PROJECT</div>
+        </div>
+    </div>
+    <div class="pik_n_txt">
+      <amp-img src="imgs/panels.png" class="small_pik" alt="Panels" layout="fixed" width="76" height="76"></amp-img>
+      <div class="right_txt">
+        <div class="right_title Arial-BoldItalicMT">Class aptent taciti sociosqu ad</div>
+        <div class="underline ArialMT">Cras porta suscipit tellus eu commodo. Aliqua eu mi vel magna sollicitudin congue eu</div>
+        <div class="v_p GothamRounded-Medium">VIEW PROJECT</div>
+      </div>
+  </div>
+  <div class="pik_n_txt" id="del_border">
+    <amp-img src="imgs/stadion.png" class="small_pik" alt="Stadium" layout="fixed" width="76" height="76"></amp-img>
+    <div class="right_txt">
+      <div class="right_title Arial-BoldItalicMT">Litora torquent per conubia</div>
+      <div class="underline ArialMT">Cras porta suscipit tellus eu commodo. Aliqua eu mi vel magna sollicitudin congue eu</div>
+      <div class="v_p GothamRounded-Medium">VIEW PROJECT</div>
+    </div>
+</div>
+  </div>
+ </div>
+ </div>
+  <footer>
+    <hr>
+    <div class="f_txt ArialMT">
+      <div class="nav_type">home page  //  about us  //  services  //  consulting  //  partners  // contact</div>
+      <div class="copyright">Copyright © Civil Development. All rights reserved.</div>
+    </div>
+  </footer>
+</body>
+</html>

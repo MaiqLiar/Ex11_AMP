@@ -1,0 +1,50 @@
+// Экран до 480px
+@body-overflow-x:       hidden;
+@header-direction:      column;
+@header-height:         auto;
+@right-hd-align:        center;
+@nav-direction:         column;
+@shadow-width:          100%;
+@image-position:        top right;
+@builders-direction:    column;
+@two-photos-align:      center;
+@t-text-justify:        center;
+@text-icons-direction:  row;
+@alert-width:           calc(50% - 7.5px);
+@alert-padding-right:   10px;
+@alert-margin-bottom:   0;
+@corner-right:          -20px;
+@set3-direction:        column;
+@col-width:             auto;
+@title-margin-top:      0;
+@item-padding-right:    0;
+
+@import "_common";
+
+ul {
+  .nav-gradient();
+  border-bottom: 2px solid @nav-border;
+}
+
+.logo_sub_t,
+.magic_m {
+  display: none;
+}
+
+.pikchi {
+  .flex(column);
+  height: 1500px;
+}
+.pikcha {
+  height: calc(100% / 4 - 10px);
+  margin-bottom: 10px;
+}
+
+footer {
+  word-wrap: break-word;
+  text-align: center;
+
+  .f_txt {
+    .side-margins(10px);
+  }
+}

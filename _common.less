@@ -1,0 +1,475 @@
+// Всё, что одинаково на всех размерах экрана.
+// Различающиеся значения берутся из переменных, которые задаёт
+// каждый style_*.less перед подключением этого файла.
+
+@import "_variables";
+@import "_mixins";
+@import "_fonts";
+
+body {
+  background: @page-bg;
+  overflow-x: @body-overflow-x;
+}
+
+.sqrs {
+  position: absolute;
+  width: 99%;
+  object-fit: contain;
+  z-index: -10;
+}
+
+// ================= HEADER =================
+header {
+  .flex(@header-direction);
+  justify-content: space-between;
+  height: @header-height;
+  .page-margins();
+  position: relative;
+
+  .head_light {
+    position: absolute;
+    z-index: -9;
+    height: 300%;
+    width: 100%;
+  }
+}
+
+.left_hd {
+  .flex();
+  margin-top: 15px;
+
+  .gears {
+    object-fit: contain;
+  }
+
+  .logo_sub_t {
+    font-size: 12px;
+    text-align: end;
+    margin-top: 0;
+    margin-right: 4px;
+    color: @grey-light;
+  }
+
+  .cidev {
+    .flex();
+    font-size: 20px;
+
+    .city,
+    .dev {
+      margin-top: 5px;
+      margin-bottom: 0;
+      font-family: 'Kievit-Black';
+    }
+    .city {
+      color: @teal-dark;
+      font-weight: bold;
+    }
+    .dev {
+      color: @grey-logo;
+      font-weight: normal;
+    }
+  }
+}
+
+.right_hd {
+  .flex(column);
+  align-self: @right-hd-align;
+  margin-top: 15px;
+
+  .search {
+    font-size: 14px;
+    text-align: left;
+  }
+
+  .search_bar {
+    .flex();
+    justify-content: end;
+    width: 200px;
+    margin-right: 30px;
+    background: linear-gradient(to right, #d5d5d5, #e3e3e3);
+    box-shadow: 1px 2px 1px rgba(0, 0, 0, 0.1);
+
+    .go {
+      width: 100%;
+      font-size: 16px;
+      margin: 3px 3px 3px 0;
+      text-align: right;
+      color: @grey-go;
+    }
+    .loopa {
+      position: absolute;
+      width: 45px;
+      margin-right: -15px;
+      margin-top: -4px;
+    }
+  }
+}
+
+// ================= NAV =================
+nav {
+  position: relative;
+  margin-top: 25px;
+  .page-margins();
+  .flex(@nav-direction);
+  justify-content: space-around;
+  align-items: center;
+}
+
+ul {
+  margin: 0;
+  position: relative;
+  .flex(column);
+  align-items: center;
+  padding: 0;
+  width: 100%;
+}
+
+.arrow {
+  position: absolute;
+  top: 2px;
+}
+
+h4 {
+  font-weight: normal;
+  text-align: center;
+}
+
+#ul7 {
+  display: none;
+}
+
+// ================= MAIN =================
+.main {
+  position: relative;
+  .page-margins();
+  margin-top: 25px;
+}
+
+.main_top_shadow {
+  position: absolute;
+  left: 50%;
+  top: -25px;
+  width: @shadow-width;
+  transform: translate(-50%, 0);
+  align-self: center;
+  z-index: -9;
+}
+
+.pikchi {
+  width: 100%;
+  margin: 0 auto;
+}
+
+.pikcha {
+  position: relative;
+  overflow: hidden;
+
+  .image {
+    .fill-parent();
+    object-fit: cover;
+    object-position: @image-position;
+    z-index: -1;
+  }
+
+  .blu {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 80%;
+    background: fade(@teal, 80%);
+
+    .blu_t {
+      font-size: 30px;
+      color: @white;
+      text-align: left;
+      font-weight: bold;
+      margin-bottom: 0;
+      margin-left: 5px;
+    }
+    .blu_subt {
+      font-size: 10px;
+      margin-bottom: 20px;
+      margin-left: 5px;
+    }
+  }
+}
+
+.b_top_shadow {
+  margin-top: 10px;
+  margin-left: 15%;
+  width: 70%;
+  height: 20px;
+  transform: rotate(180deg);
+  z-index: -9;
+}
+.b_bottom_shadow {
+  position: absolute;
+  bottom: 0;
+  margin-left: 15%;
+  width: 70%;
+  transform: rotate(180deg);
+}
+.b_bottom_shine {
+  position: absolute;
+  left: 0;
+  bottom: -100px;
+  width: 100%;
+  height: 100px;
+  z-index: -7;
+}
+
+.builders {
+  .flex(@builders-direction);
+  position: relative;
+  margin-top: -5px;
+  margin-bottom: 0;
+  z-index: 1;
+  background: @page-bg;
+
+  .b_shine {
+    position: absolute;
+    width: 100%;
+  }
+
+  .two_photos {
+    position: relative;
+    align-self: @two-photos-align;
+
+    .blurry_p {
+      object-fit: contain;
+      height: 100%;
+    }
+    .people {
+      position: absolute;
+      left: 64px;
+      top: 12px;
+      height: 95%;
+      object-fit: contain;
+    }
+  }
+
+  .more_text {
+    .flex(column);
+    justify-content: center;
+    margin-left: 0;
+    width: 100%;
+    padding-bottom: 25px;
+
+    .t_text {
+      .flex();
+      position: relative;
+      align-items: center;
+      justify-content: @t-text-justify;
+
+      .building_t {
+        font-size: 22px;
+        margin-bottom: 5px;
+        color: @teal;
+        .soft-shadow();
+
+        .build {
+          color: @teal-dark;
+        }
+      }
+      .slesh {
+        font-size: 60px;
+        color: @white;
+        margin-left: 5px;
+        .soft-shadow();
+      }
+      .small_bt {
+        font-size: 12px;
+        margin-left: 5px;
+        color: @brown-grey;
+      }
+    }
+
+    .text_icons {
+      .flex(@text-icons-direction);
+      position: relative;
+      font-size: 12px;
+      margin-top: 10px;
+
+      .alert_tools {
+        .flex();
+        position: relative;
+        width: @alert-width;
+        padding-right: @alert-padding-right;
+        margin-bottom: @alert-margin-bottom;
+        border-radius: 10px;
+        color: @grey-text;
+
+        .corner {
+          position: absolute;
+          top: -20px;
+          right: @corner-right;
+          width: 100%;
+          height: 100%;
+          z-index: -8;
+        }
+        .at {
+          height: 40px;
+          margin-right: 15px;
+        }
+        .at_txt {
+          position: relative;
+
+          .at_tit {
+            color: @text-dark;
+            margin-top: 10px;
+            margin-bottom: 10px;
+            font-size: 13px;
+          }
+        }
+      }
+    }
+  }
+}
+
+#alert_tools_tools {
+  margin-left: 15px;
+}
+
+.underline {
+  text-decoration: underline;
+  color: @grey-text;
+  font-size: 12px;
+}
+
+// ================= ЧЁРНЫЙ БЛОК (3 колонки) =================
+.black {
+  position: relative;
+  width: 100%;
+  margin-top: 25px;
+  padding-bottom: 25px;
+  background: linear-gradient(to bottom, @black-top, @black-bottom);
+  z-index: 1;
+}
+
+.set3 {
+  position: relative;
+  .page-margins();
+  .flex(@set3-direction);
+  gap: 20px;
+
+  .first,
+  .second,
+  .third {
+    width: @col-width;
+  }
+
+  .title_fsth {
+    .flex(column);
+    position: relative;
+    margin-top: @title-margin-top;
+    background-color: @panel-bg;
+    border-bottom: 2px solid @divider;
+
+    .title123 {
+      color: @white;
+      font-size: 22px;
+      font-weight: bold;
+      margin-left: 15px;
+      margin-top: 10px;
+
+      .next_txt {
+        color: @grey-light;
+      }
+    }
+    .sub_title123 {
+      color: fade(@white, 50%);
+      font-size: 9px;
+      margin-left: 15px;
+      margin-bottom: 10px;
+    }
+    .arrow_down {
+      position: absolute;
+      height: 32px;
+      align-self: flex-end;
+      bottom: -8px;
+    }
+  }
+
+  .pik_n_txt {
+    .flex();
+    align-items: flex-start;
+    margin-top: 25px;
+    padding-bottom: 10px;
+    padding-right: @item-padding-right;
+    border-bottom: 2px solid @divider;
+
+    .small_pik {
+      .side-margins(15px);
+      object-fit: contain;
+    }
+    .right_title {
+      color: @white;
+      font-size: 13px;
+    }
+    .v_p {
+      font-size: 12px;
+      color: @teal-light;
+      margin-top: 10px;
+    }
+  }
+
+  .plus1 {
+    .plus-row();
+  }
+  .plus2 {
+    .plus-row();
+    background: rgba(0, 0, 0, 0.05);
+  }
+  .plus_img {
+    .side-margins(15px);
+    position: relative;
+    height: 15px;
+  }
+  .plus_txt {
+    color: @white;
+  }
+  .punkt {
+    align-self: flex-start;
+    .side-margins(15px);
+    font-size: 17px;
+    color: @teal-light;
+  }
+  .second_p_t {
+    color: @grey-text;
+  }
+  .more {
+    color: @white;
+  }
+}
+
+#del_border {
+  border: none;
+}
+
+// ================= FOOTER =================
+hr {
+  margin: 0 0 21px;
+  height: 2px;
+  border: none;
+  background-color: @hr-color;
+}
+
+footer {
+  padding-top: 2px;
+  background: @footer-bg;
+  color: @grey-text;
+
+  .f_txt {
+    .flex(column);
+    justify-content: center;
+    align-items: center;
+
+    .nav_type {
+      font-size: 13px;
+    }
+    .copyright {
+      margin-bottom: 30px;
+      font-size: 10px;
+    }
+  }
+}

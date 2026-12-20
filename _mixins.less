@@ -1,0 +1,42 @@
+// display:flex + направление
+.flex(@direction: row) {
+  display: flex;
+  flex-direction: @direction;
+}
+
+// отступы слева и справа по 5% (общие для header, nav, main, set3)
+.page-margins() {
+  margin-left: @page-margin;
+  margin-right: @page-margin;
+}
+
+.side-margins(@size) {
+  margin-left: @size;
+  margin-right: @size;
+}
+
+// абсолютное заполнение родителя
+.fill-parent() {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.soft-shadow() {
+  text-shadow: 2px 2px 1px rgba(0, 0, 0, 0.1);
+}
+
+.nav-gradient() {
+  background: linear-gradient(to bottom, @white, @nav-light);
+}
+
+// строка с плюсиком / номером (.plus1 и .plus2)
+.plus-row() {
+  .flex();
+  position: relative;
+  align-items: center;
+  font-size: 12px;
+  padding: 10px @item-padding-right 10px 0;
+}
